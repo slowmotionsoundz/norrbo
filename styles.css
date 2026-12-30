@@ -337,3 +337,15 @@ p { margin: 0 0 1em; }
 .site-footer a:hover,
 .legal-page a:hover { text-decoration: underline; }
 .fineprint a { color: var(--accent); }
+
+/* Buy button */
+.btn-buy {
+  display: block;
+  width: 100%;
+  text-align: center;
+  margin: 18px 0 10px;
+  padding: 15px 24px;
+  font-size: 1.02rem;
+}
+
+.buy-note { font-size: .88rem; color: var(--ink-soft); margin: 0 0 14px; }
