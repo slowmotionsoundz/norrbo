@@ -330,3 +330,10 @@ p { margin: 0 0 1em; }
   .notify { flex-direction: column; }
   .notify .btn { width: 100%; }
 }
+
+/* Footer and legal page links */
+.site-footer a,
+.legal-page a { color: var(--accent); text-decoration: none; }
+.site-footer a:hover,
+.legal-page a:hover { text-decoration: underline; }
+.fineprint a { color: var(--accent); }
